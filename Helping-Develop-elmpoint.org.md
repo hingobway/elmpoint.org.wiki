@@ -72,9 +72,9 @@ a. Go to `http://localhost/gh/` and run through the initial setup--the only thin
 
 b. Go to the ghost configuration panel at `http://localhost/gh/ghost`. Choose `Labs` in the sidebar, then under `Import Content` choose the provided ghost configuration file and click `Import`.
 
-c. Download [the Attila theme](https://github.com/zutrinken/attila/archive/master.zip). Go to `Design` in the sidebar and choose `Upload a theme`. Then select that zip.
+c. Download [the Attila theme](/zutrinken/attila/archive/master.zip). Go to `Design` in the sidebar and choose `Upload a theme`. Then select that zip.
 
-d. Go to `General` and upload the `Publication logo`. The icon can be found at `http://localhost/images/logo-512.png` (in the repo, `/web/public/images/logo-512.png`.)
+d. Go to `General` and upload the `Publication logo`. The icon can be found at `http://localhost/images/logo-512.png` (in the repo, [`/web/public/images/logo-512.png`](/hingobway/elmpoint.org/blob/master/web/public/images/logo-512.png).)
 
 > **NOTE:** Depending on what edition of Docker you have, Docker may not be running on localhost. If you get nothing when you go to localhost, try running `docker-machine ip` in your terminal and use that IP address instead.
 
