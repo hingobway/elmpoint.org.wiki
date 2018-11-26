@@ -3,6 +3,7 @@ Here's a quick rundown of the makeup of the code, how to set it up on your machi
 ## Contents
 
 1. [Code Explanation](#code-explanation)
+1. [Contribution Guidelines](#contribution-guidelines)
 1. [Installation](#installation)
 
 ## Code Explanation
