@@ -1,5 +1,5 @@
-[Home](/hingobway/elmpoint.org/wiki/)
+[[Home|home]]
 
-[Contributing](/hingobway/elmpoint.org/wiki/helping-develop-elmpoint.org)
+[[Contributing|helping-develop-elmpoint.org]]
 
-[User Guide](/hingobway/elmpoint.org/wiki/usage)
+[[User Guide|usage]]
