@@ -74,6 +74,11 @@ $ docker-compose logs -f [container name]
 $ docker-compose logs -f web
 ```
 
+Changes you make to any files in the repo will automatically propagate in its container, with the exception of Docker configuration files (Dockerfile or docker-compose.yml) and any environment configuration variables in `/.env`. For changes to either of those, you can reload the full project with:
+```sh
+$ docker-compose up -d --build
+```
+
 ### 4. Finalizing Setup
 Almost everything should work out of the box, with the exception of Ghost. Ghost must be configured in full as configuration is stored in a docker volume (persistent unless you force remove it, like above). This takes a few steps:
 
