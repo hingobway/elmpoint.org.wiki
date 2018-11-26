@@ -41,10 +41,19 @@ You'll need [Docker](https://www.docker.com/get-started) to run this project. Wh
 
 Then, clone the source and you're ready to move on.
 
-### 2. Configuration
+### 2. Preparation & Configuration
 This project uses one root configuration file, which is currently just a standard `.env` file at the root. To get this file, with whatever tokens you may need, [message @hingobway](https://twitter.com/hingobway).
 
 Also, Ghost will require configuration to run. If you are authorized to receive tokens, a JSON file containing Ghost configuration can also be sent to you to save some time with that.
+
+The static application files (js & css) need to built for the website to work properly. This is fully prepared already, so you can do this by running the following (must be inside `web/`):
+```sh
+# Gulp once for prep
+$ gulp all
+
+# Watch for changes and gulp on changes
+$ gulp watch
+```
 
 ### 3. Starting the application
 You should be in the root directory of the project in bash/git bash. Here are a few useful commands:
