@@ -5,4 +5,4 @@ Here you can find extra information about the usage of the site, along with cont
 
 Handy links:
 - [[Usage Home|usage]]
-- [[Contributing to the code|helping-develop-elmpoint-org]]
+- [[Contributing to the code|helping-develop-elmpoint.org]]
